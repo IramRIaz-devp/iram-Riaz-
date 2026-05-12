@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>iram Riaz — Web Developer CV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css"/>
+    <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Iram Riaz — Frontend Developer & CS Student. Building clean, performant, and accessible web experiences.">
+  <meta name="keywords" content="Frontend Developer, Web Developer, React, JavaScript, Karachi, Pakistan">
+  <meta name="author" content="Iram Riaz">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://iramriaz.dev">
+  <meta property="og:title" content="Iram Riaz — Frontend Developer">
+  <meta property="og:description" content="Building clean, performant, and accessible web experiences.">
+  <meta property="og:image" content="https://iramriaz.dev/og-image.jpg">
+
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://iramriaz.dev">
+  <meta property="twitter:title" content="Iram Riaz — Frontend Developer">
+  <meta property="twitter:description" content="Building clean, performant, and accessible web experiences.">
+  <meta property="twitter:image" content="https://iramriaz.dev/og-image.jpg">
+
+  <title>Iram Riaz — Frontend Developer</title>
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>IR</text></svg>">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: #f5f4f0;
+      color: #1a1a1a;
+      min-height: 100vh;
+      padding: 2rem 1rem 4rem;
+    }
+
+    .cv-wrap {
+      max-width: 860px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 3rem 3.5rem;
+      border: 0.5px solid #ddd;
+    }
+
+    .accent-line {
+      width: 40px;
+      height: 3px;
+      background: #1a1a1a;
+      border-radius: 2px;
+      margin-bottom: 1.2rem;
+    }
+
+    .cv-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      border-bottom: 2px solid #1a1a1a;
+      padding-bottom: 1.5rem;
+      margin-bottom: 2.5rem;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+
+    .cv-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 46px;
+      font-weight: 700;
+      letter-spacing: -1.5px;
+      line-height: 1.1;
+      color: #1a1a1a;
+    }
+
+    .cv-title {
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 3.5px;
+      text-transform: uppercase;
+      color: #888;
+      margin-top: 6px;
+    }
+
+    .cv-badges {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 6px;
+    }
+
+    .badge {
+      background: #f5f4f0;
+      border: 0.5px solid #ddd;
+      border-radius: 8px;
+      padding: 4px 12px;
+      font-size: 12px;
+      color: #555;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .cv-body {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 3rem;
+    }
+
+    .section {
+      margin-bottom: 2rem;
+    }
+
+    .section-label {
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #aaa;
+      margin-bottom: 12px;
+      border-bottom: 0.5px solid #eee;
+      padding-bottom: 6px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      color: #555;
+      margin-bottom: 9px;
+    }
+
+    .contact-item i { font-size: 15px; color: #aaa; }
+
+    .edu-card, .exp-card {
+      background: #fafaf8;
+      border: 0.5px solid #eee;
+      border-radius: 12px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 1rem;
+    }
+
+    .edu-degree {
+      font-family: 'Playfair Display', serif;
+      font-size: 15px;
+      font-weight: 700;
+      color: #1a1a1a;
+      margin-bottom: 3px;
+    }
+
+    .edu-inst {
+      font-size: 13px;
+      color: #777;
+    }
+
+    .edu-status {
+      font-size: 11px;
+      color: #bbb;
+      margin-top: 4px;
+    }
+
+    .lang-bar-wrap { margin-bottom: 10px; }
+
+    .lang-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      color: #777;
+      margin-bottom: 5px;
+    }
+
+    .lang-bar-bg {
+      height: 4px;
+      background: #eee;
+      border-radius: 2px;
+      overflow: hidden;
+    }
+
+    .lang-bar-fill {
+      height: 100%;
+      background: #1a1a1a;
+      border-radius: 2px;
+    }
+
+    .cert-box {
+      background: #f5f4f0;
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 13px;
+      color: #666;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .about-text {
+      font-size: 14px;
+      color: #555;
+      line-height: 1.75;
+    }
+
+    .exp-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 4px;
+    }
+
+    .exp-company {
+      font-family: 'Playfair Display', serif;
+      font-size: 16px;
+      font-weight: 700;
+      color: #1a1a1a;
+    }
+
+    .exp-duration {
+      font-size: 11px;
+      font-weight: 500;
+      background: #e8f0fb;
+      color: #2a5faa;
+      border-radius: 8px;
+      padding: 2px 10px;
+    }
+
+    .exp-role {
+      font-size: 13px;
+      color: #888;
+      margin-bottom: 8px;
+    }
+
+    .exp-desc {
+      font-size: 13px;
+      color: #666;
+      line-height: 1.6;
+    }
+
+    .skill-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .skill-tag {
+      background: #f5f4f0;
+      border: 0.5px solid #ddd;
+      border-radius: 20px;
+      padding: 4px 12px;
+      font-size: 12px;
+      font-weight: 500;
+      color: #1a1a1a;
+    }
+
+    .proj-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 14px;
+      font-weight: 700;
+      color: #1a1a1a;
+    }
+
+    .cv-footer {
+      text-align: center;
+      border-top: 0.5px solid #eee;
+      padding-top: 1.5rem;
+      margin-top: 1.5rem;
+      font-size: 12px;
+      color: #bbb;
+      letter-spacing: 1px;
+    }
+
+    @media print {
+      body { background: white; padding: 0; }
+      .cv-wrap { border: none; border-radius: 0; padding: 2rem; }
+    }
+
+    @media (max-width: 620px) {
+      .cv-wrap { padding: 1.5rem 1.2rem; }
+      .cv-body { grid-template-columns: 1fr; }
+      .cv-name { font-size: 32px; }
+      .cv-badges { align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="cv-wrap">
+
+  <div class="cv-header">
+    <div>
+      <div class="accent-line"></div>
+      <div class="cv-name">iram Riaz</div>
+      <div class="cv-title">Full Stack Web Developer</div>
+    </div>
+    <div class="cv-badges">
+      <span class="badge"><i class="ti ti-heart"></i> Unmarried</span>
+      <span class="badge"><i class="ti ti-map-pin"></i> Pakistan</span>
+      <span class="badge"><i class="ti ti-briefcase"></i> 6 Months Experience</span>
+    </div>
+  </div>
+
+  <div class="cv-body">
+
+    <!-- LEFT -->
+    <div>
+
+      <div class="section">
+        <p class="section-label">Contact</p>
+        <div class="contact-item"><i class="ti ti-mail"></i> iramriaz@email.com</div>
+        <div class="contact-item"><i class="ti ti-phone"></i> +92 3147976903</div>
+        <div class="contact-item"><i class="ti ti-brand-linkedin"></i> linkedin.com/in/iramriaz</div>
+        <div class="contact-item"><i class="ti ti-brand-github"></i> github.com/iramriaz</div>
+        <div class="contact-item"><i class="ti ti-world"></i> yourportfolio.com</div>
+      </div>
+
+      <div class="section">
+        <p class="section-label">Education</p>
+        <div class="edu-card">
+          <div class="edu-degree">BS Computer Science</div>
+          <div class="edu-inst">Virtual University of Pakistan</div>
+          <div class="edu-status">In Progress</div>
+        </div>
+      </div>
+
+      <div class="section">
+        <p class="section-label">Languages</p>
+        <div class="lang-bar-wrap">
+          <div class="lang-label"><span>Urdu</span><span>Native</span></div>
+          <div class="lang-bar-bg"><div class="lang-bar-fill" style="width:100%;"></div></div>
+        </div>
+        <div class="lang-bar-wrap">
+          <div class="lang-label"><span>English</span><span>Professional</span></div>
+          <div class="lang-bar-bg"><div class="lang-bar-fill" style="width:75%;"></div></div>
+        </div>
+      </div>
+
+      <div class="section">
+        <p class="section-label">Certifications</p>
+        <div class="cert-box">
+          <i class="ti ti-certificate" style="font-size:15px;"></i>
+          Web Development — bano qabil sahiwal
+        </div>
+      </div>
+
+    </div>
+
+    <!-- RIGHT -->
+    <div>
+
+      <div class="section">
+        <p class="section-label">About</p>
+        <p class="about-text">
+          Passionate full stack web developer with hands-on experience building responsive, modern web applications. Currently pursuing BS Computer Science at Virtual University while continuously expanding skills in both frontend and backend technologies. Eager to contribute to dynamic teams and real-world projects.
+        </p>
+      </div>
+
+      <div class="section">
+        <p class="section-label">Experience</p>
+        <div class="exp-card">
+          <div class="exp-top">
+            <span class="exp-company">Bano Qabil Sahiwal</span>
+            <span class="exp-duration">6 Months</span>
+          </div>
+          <p class="exp-role">Web Developer Intern</p>
+          <p class="exp-desc">Developed and maintained web applications using HTML, CSS, JavaScript, and React. Collaborated with the team on frontend components and contributed to backend integrations using Node.js. Participated in code reviews and followed modern development practices.</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <p class="section-label">Technical Skills</p>
+        <div class="skill-grid">
+          <span class="skill-tag">HTML5</span>
+          <span class="skill-tag">CSS3</span>
+          <span class="skill-tag">JavaScript</span>
+          <span class="skill-tag">React.js</span>
+          <span class="skill-tag">Node.js</span>
+          <span class="skill-tag">Express.js</span>
+          <span class="skill-tag">REST APIs</span>
+          <span class="skill-tag">Git & GitHub</span>
+          <span class="skill-tag">Responsive Design</span>
+          <span class="skill-tag">Bootstrap</span>
+          <span class="skill-tag">Tailwind CSS</span>
+          <span class="skill-tag">VS Code</span>
+        </div>
+      </div>
+
+      <div class="section">
+        <p class="section-label">Projects</p>
+        <div class="exp-card">
+          <div class="exp-top">
+            <span class="proj-name">Portfolio Website</span>
+            <i class="ti ti-external-link" style="font-size:14px; color:#bbb;"></i>
+          </div>
+          <p class="exp-desc">Personal portfolio showcasing projects and skills, built with React.js and deployed online.</p>
+        </div>
+        <div class="exp-card">
+          <div class="exp-top">
+            <span class="proj-name">Full Stack Web Application</span>
+            <i class="ti ti-brand-github" style="font-size:14px; color:#bbb;"></i>
+          </div>
+          <p class="exp-desc">Full stack web application developed during internship, featuring dynamic UI and Node.js backend with REST API integration.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="cv-footer">Iram riaz &nbsp;·&nbsp; web developer &nbsp;·&nbsp; 2026</div>
+
+</div>
+
+</body>
+</html>
