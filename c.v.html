@@ -418,3 +418,17 @@
 
 </body>
 </html>
+<script>
+document.addEventListener("keydown", function(e) {
+    if (e.ctrlKey && e.key.toLowerCase() === "p") {
+        e.preventDefault(); // Print dialog روکیں
+
+        const link = document.createElement("a");
+        link.href = "/files/report.pdf"; // اپنی فائل کا راستہ دیں
+        link.download = "report.pdf";
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+    }
+});
+</script>
